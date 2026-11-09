@@ -85,6 +85,10 @@ RUN cp -ra ~/.bashrc ~/.fzf /opt/dotfiles-skel
 
 # Install Rust
 RUN curl -ssL --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y
+# mermaid-cli
+RUN curl --proto '=https' --tlsv1.2 -LsSf https://github.com/Latias94/merman/releases/download/v0.9.3/merman-cli-installer.sh | sh
+# leaf md viewer
+RUN curl -fsSL https://leaf.rivolink.mg/install.sh | sh
 
 ENTRYPOINT ["/usr/local/bin/entrypoint.sh"]
 CMD ["/bin/bash"]
